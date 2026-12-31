@@ -1,11 +1,11 @@
 {
  "packages": {
   "5.0.0": {
-   "version": "5.0.1",
-   "file": "5.0.1-for-5.0.0.avatar-update",
-   "sha256": "b3421e531039cc9b53d31529743d74c5e4bea71f25953485c9f3e6847d61f16c",
-   "size": 88465,
-   "notes": "Pehla live update: check karta hai ke updates bina setup ke aate hain. Andar chhoti si safai."
+   "version": "5.1.0",
+   "file": "5.1.0-for-5.0.0.avatar-update",
+   "sha256": "683664ba72822f49c73552c3d6e4cad02506949952dce0b31adf13ff8d0c4d69",
+   "size": 497530,
+   "notes": "Voice page bilkul naya: step by step apni awaaz, wahin recording, shor/saans/khali jagah saaf, bass aur clarity, haan/hansi jaisi apni awaazein, aur clone ka test."
   }
  },
  "setup": {
