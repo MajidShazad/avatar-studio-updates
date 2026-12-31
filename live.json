@@ -1,5 +1,13 @@
 {
- "packages": {},
+ "packages": {
+  "5.0.0": {
+   "version": "5.0.1",
+   "file": "5.0.1-for-5.0.0.avatar-update",
+   "sha256": "b3421e531039cc9b53d31529743d74c5e4bea71f25953485c9f3e6847d61f16c",
+   "size": 88465,
+   "notes": "Pehla live update: check karta hai ke updates bina setup ke aate hain. Andar chhoti si safai."
+  }
+ },
  "setup": {
   "version": "5.0.0"
  }
