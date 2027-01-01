@@ -1,11 +1,11 @@
 {
  "packages": {
   "5.0.0": {
-   "version": "5.1.0",
-   "file": "5.1.0-for-5.0.0.avatar-update",
-   "sha256": "683664ba72822f49c73552c3d6e4cad02506949952dce0b31adf13ff8d0c4d69",
-   "size": 497530,
-   "notes": "Voice page bilkul naya: step by step apni awaaz, wahin recording, shor/saans/khali jagah saaf, bass aur clarity, haan/hansi jaisi apni awaazein, aur clone ka test."
+   "version": "5.2.0",
+   "file": "5.2.0-for-5.0.0.avatar-update",
+   "sha256": "084e31715c838c09bc37f0c07fcaf796b73321795b0cea930e9e15b23ae0be55",
+   "size": 612834,
+   "notes": "Voice page: sachche number (0 ajnabi, 100 aap khud), blind test, saaf recorder, aur mic band/nikla hua, ghalat text ya goonj foran pakri jati hai. Test ek dafa dobara chalayein."
   }
  },
  "setup": {
