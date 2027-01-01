@@ -1,0 +1,280 @@
+{
+ "format": 1,
+ "system": "windows",
+ "templates": [
+  {
+   "id": "marble-stage",
+   "name": "Marble Stage",
+   "about": "A ball drops onto a stand with a ring of beads. Change what it is made of, its colours and its size.",
+   "program": "marble_stage",
+   "at": 4.0,
+   "poster": "marble-stage.png"
+  },
+  {
+   "id": "size-compare",
+   "name": "Size Comparison",
+   "about": "Balls from the smallest to the largest, with names and numbers. Write your own list: planets, countries, prices.",
+   "program": "size_compare",
+   "at": 13.5,
+   "poster": "size-compare.png"
+  },
+  {
+   "id": "planet-rings",
+   "name": "What If Planet",
+   "about": "A planet with seas and land. Switch rings and moons on, lean it, change its colours and continents.",
+   "program": "planet_rings",
+   "at": 8.0,
+   "poster": "planet-rings.png"
+  },
+  {
+   "id": "marble-race",
+   "name": "Marble Race",
+   "about": "Two to four marbles with your names race to the line. You choose who wins and how close it is.",
+   "program": "marble_race",
+   "at": 9.0,
+   "poster": "marble-race.png"
+  },
+  {
+   "id": "domino-growth",
+   "name": "Growing Dominoes",
+   "about": "Each domino is larger than the one that knocks it over. Change how many there are and how fast they grow.",
+   "program": "domino_growth",
+   "at": 3.6,
+   "poster": "domino-growth.png"
+  },
+  {
+   "id": "newton-cradle",
+   "name": "Newton's Cradle",
+   "about": "Let go of one, two or more balls and as many fly out on the other side. Real speed or slow motion.",
+   "program": "newton_cradle",
+   "at": 2.5,
+   "poster": "newton-cradle.png"
+  },
+  {
+   "id": "pendulum-wave",
+   "name": "Pendulum Wave",
+   "about": "Balls on strings start together, fall out of step and come back in line after 30 seconds.",
+   "program": "pendulum_wave",
+   "at": 4.5,
+   "poster": "pendulum-wave.png"
+  },
+  {
+   "id": "galton-board",
+   "name": "Galton Board",
+   "about": "Hundreds of beads go left or right by chance and build a curve. Make it fair or unfair.",
+   "program": "galton_board",
+   "at": 16.5,
+   "poster": "galton-board.png"
+  },
+  {
+   "id": "ripple-grid",
+   "name": "Meeting Waves",
+   "about": "Waves from one, two or three places run through a field of posts. It repeats without a seam.",
+   "program": "ripple_grid",
+   "at": 4.0,
+   "poster": "ripple-grid.png"
+  },
+  {
+   "id": "bar-chart",
+   "name": "3D Bar Chart",
+   "about": "Bars with your names and numbers grow one after the other, and the largest lights up.",
+   "program": "bar_chart",
+   "at": 9.0,
+   "poster": "bar-chart.png"
+  }
+ ],
+ "files": {
+  "bin/marble_stage.exe": "5093d4ac931845640e439563d3d3f6eb54bbea688fa20294d990dd93953c714c",
+  "marble-stage.png": "cd532dbc124477f329ccaaee565f154b38eb5f53860c10ea5771f981b047f710",
+  "bin/size_compare.exe": "29189a4119646c4f416f3efbdd540398a4fc8cae3bcc75ef28d84a371f24468d",
+  "size-compare.png": "d7aa59902ccb27cd80bccf78036312544ce3b65e392b4e69062ce41debe41a38",
+  "bin/planet_rings.exe": "22ce8ffc089a8c1495bf22044b2e4786b75ebfb6b050837d1d6d000d2fba6f6a",
+  "planet-rings.png": "1c44054c5a29117bc51c72727164dd440ea2746df02601f987be0884d923ab65",
+  "bin/marble_race.exe": "778a7a7d2aaf2de048cfc22ebafd652df2efcc9b177567a3e3ca1b3df3380d6b",
+  "marble-race.png": "518f70ca6d0e262a0fd24ce9c2b4b141adfd0c9c2db02ff1b1c22167b29d9142",
+  "bin/domino_growth.exe": "89600edfd84c7124b1041a36db5d869d58cc3435045e5d00061c2dd337325b75",
+  "domino-growth.png": "aa79b2e2a5f647731ab8c169931d705b28bfed26adb19c4d37c3319017451696",
+  "bin/newton_cradle.exe": "303377c918719a0a4eea8b554334cd6e2b748070345c486907e92a3f9bed68d3",
+  "newton-cradle.png": "792462a605ddd9205ee82676eb5d86fae915e52376b810a3c5997f6e8b9d59f5",
+  "bin/pendulum_wave.exe": "2dbcb2b2f01ff98bbd067a9d10f1637dd16a1de202fa5c9186c76a75bb29e200",
+  "pendulum-wave.png": "3ba3dd5cf389dfcb343d552518eef00c19f615726f2e2bd9ebce60e49bb20eaa",
+  "bin/galton_board.exe": "33ecd8d4fdc9c5744587d747493f3f1e1300b679e6ab407c5718f419fcc0328b",
+  "galton-board.png": "21c24bcb2914520e47a1e4b4573a4b12e4f590d607920de7473e87a9789b6fe7",
+  "bin/ripple_grid.exe": "52bd4ef45b7f51735e793373d460445266314aed42b3c9e816b0e1ea444f730c",
+  "ripple-grid.png": "5ca2f7c26e735f9db18029a90e3b672a5116a03c6e8f8529e7dcbf66c7142043",
+  "bin/bar_chart.exe": "a47fc01aff9c7a43eed30c78afef8dfa9ea025def081fac9855aa00f0f40dfb4",
+  "bar-chart.png": "a0450acf2d667c1c560664997f02d5ff79f20b8b7ab9c636e4c0f6302b92e97b",
+  "bin/avcodec-62.dll": "20c9273f71fd94bb9b55b6f57493101c1bf211a02a4b987e77e4707d9eef0da0",
+  "bin/avdevice-62.dll": "8cf5d055fd305a9a201246463c7659a3619813b0faa2619d5e536a4cef1e3051",
+  "bin/avfilter-11.dll": "a9af0928a3b91d8d53f1ec230e3772bc2ba76a742da70af6d5ea2df974c99339",
+  "bin/avformat-62.dll": "b8cd8fb5ed6cd12825b1c4bd2b5f62f04120a8214ee6a969b861f0f40cd56c04",
+  "bin/avutil-60.dll": "0b1870622b21d574c1a3a47e4d3f8cd60a01f699c2eefb8ed6a1798e641e107d",
+  "bin/msvcp140.dll": "59d325227321d52b9a523ea401ce6787a5d59f78229a0ff3a6f124e5d3445685",
+  "bin/swresample-6.dll": "a2678653b0111da64b1514a995265ce0f7b055c7b71aade6d293d1c8fd38fa16",
+  "bin/swscale-9.dll": "97587940fa9003e2b245b8b5fea040c57c0dd1561cfa05b0cd0e93b29a4aad28",
+  "bin/vcruntime140.dll": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+  "bin/vcruntime140_1.dll": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63",
+  "bin/wgpu_native.dll": "5e26249c40dcdac43f5adca3195fcf40e4ec6c67472b38510165f411fcc198e7",
+  "bin/Bloodshot-LICENSE.txt": "b1fe69afe2f6fe0884efc8936dab69bbdf3a319b3828a965ee1304fbd6a60021",
+  "bin/Bloodshot-NOTICES.md": "71a4b81c9c38b653d981bba92549da07afb0bb458672776332f09f797625e000",
+  "bin/FFmpeg-LICENSE.txt": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+  "bin/poppins.ttf": "90373e7d838d32468438fc3e152dca0bdb12edcab99ea639f158790b1ba1fd05",
+  "bin/sora-semibold.ttf": "70414730dea6a29a7a775f86209f4e64ee6e8376df73f83d24df500aa5b4f3cd",
+  "bin/OFL-Poppins.txt": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+  "bin/OFL-Sora.txt": "ba0b9729c9428ba79a0459ab8ec575791b51509dbec213e383d0316d37fec299"
+ },
+ "sizes": {
+  "bin/marble_stage.exe": [
+   8162304,
+   3775633
+  ],
+  "marble-stage.png": [
+   421453,
+   390657
+  ],
+  "bin/size_compare.exe": [
+   8201728,
+   3794739
+  ],
+  "size-compare.png": [
+   409644,
+   380577
+  ],
+  "bin/planet_rings.exe": [
+   8182272,
+   3786898
+  ],
+  "planet-rings.png": [
+   424410,
+   396320
+  ],
+  "bin/marble_race.exe": [
+   8192000,
+   3792792
+  ],
+  "marble-race.png": [
+   484836,
+   458742
+  ],
+  "bin/domino_growth.exe": [
+   8206336,
+   3800244
+  ],
+  "domino-growth.png": [
+   436175,
+   407138
+  ],
+  "bin/newton_cradle.exe": [
+   8225280,
+   3801530
+  ],
+  "newton-cradle.png": [
+   412036,
+   384268
+  ],
+  "bin/pendulum_wave.exe": [
+   8174592,
+   3784878
+  ],
+  "pendulum-wave.png": [
+   453691,
+   428308
+  ],
+  "bin/galton_board.exe": [
+   8202240,
+   3796304
+  ],
+  "galton-board.png": [
+   472954,
+   447414
+  ],
+  "bin/ripple_grid.exe": [
+   8122880,
+   3758706
+  ],
+  "ripple-grid.png": [
+   491704,
+   466107
+  ],
+  "bin/bar_chart.exe": [
+   8165376,
+   3776172
+  ],
+  "bar-chart.png": [
+   417173,
+   389250
+  ],
+  "bin/avcodec-62.dll": [
+   93880832,
+   39057989
+  ],
+  "bin/avdevice-62.dll": [
+   4950016,
+   1861550
+  ],
+  "bin/avfilter-11.dll": [
+   32129536,
+   13338762
+  ],
+  "bin/avformat-62.dll": [
+   19947520,
+   9113572
+  ],
+  "bin/avutil-60.dll": [
+   3026432,
+   1159571
+  ],
+  "bin/msvcp140.dll": [
+   652136,
+   204046
+  ],
+  "bin/swresample-6.dll": [
+   749568,
+   340996
+  ],
+  "bin/swscale-9.dll": [
+   12972032,
+   4864824
+  ],
+  "bin/vcruntime140.dll": [
+   176488,
+   83017
+  ],
+  "bin/vcruntime140_1.dll": [
+   50544,
+   26425
+  ],
+  "bin/wgpu_native.dll": [
+   9117696,
+   3232587
+  ],
+  "bin/Bloodshot-LICENSE.txt": [
+   1064,
+   645
+  ],
+  "bin/Bloodshot-NOTICES.md": [
+   28891,
+   10622
+  ],
+  "bin/FFmpeg-LICENSE.txt": [
+   7651,
+   2634
+  ],
+  "bin/poppins.ttf": [
+   158576,
+   70988
+  ],
+  "bin/sora-semibold.ttf": [
+   58620,
+   32127
+  ],
+  "bin/OFL-Poppins.txt": [
+   4385,
+   1958
+  ],
+  "bin/OFL-Sora.txt": [
+   4385,
+   1954
+  ]
+ }
+}
