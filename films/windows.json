@@ -104,6 +104,7 @@
   "ripple-grid.png": "5ca2f7c26e735f9db18029a90e3b672a5116a03c6e8f8529e7dcbf66c7142043",
   "bin/bar_chart.exe": "a47fc01aff9c7a43eed30c78afef8dfa9ea025def081fac9855aa00f0f40dfb4",
   "bar-chart.png": "a0450acf2d667c1c560664997f02d5ff79f20b8b7ab9c636e4c0f6302b92e97b",
+  "bin/avatar_scene.exe": "7d37114a4faa0742ca838d8e2152bd65332ef7a3025744411c63d0eba2d15895",
   "bin/avcodec-62.dll": "20c9273f71fd94bb9b55b6f57493101c1bf211a02a4b987e77e4707d9eef0da0",
   "bin/avdevice-62.dll": "8cf5d055fd305a9a201246463c7659a3619813b0faa2619d5e536a4cef1e3051",
   "bin/avfilter-11.dll": "a9af0928a3b91d8d53f1ec230e3772bc2ba76a742da70af6d5ea2df974c99339",
@@ -203,6 +204,10 @@
   "bar-chart.png": [
    417173,
    389250
+  ],
+  "bin/avatar_scene.exe": [
+   8274944,
+   3827228
   ],
   "bin/avcodec-62.dll": [
    93880832,

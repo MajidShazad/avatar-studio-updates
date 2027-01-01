@@ -1,11 +1,11 @@
 {
  "packages": {
   "5.0.0": {
-   "version": "5.3.0",
-   "file": "5.3.0-for-5.0.0.avatar-update",
-   "sha256": "bfe33722866cf08ff0b7351f881ea2ef27003bdabc1ea8265d707490cc471865",
-   "size": 787175,
-   "notes": "Naya page 3D Templates: dus asli 3D films (planet, marble race, dominoes, bar chart...). Apna title, naam, number aur rang badlein aur apne graphics card par render karein. Page pehli dafa kholne par templates khud aate hain (taqreeban 120 MB)."
+   "version": "5.4.0",
+   "file": "5.4.0-for-5.0.0.avatar-update",
+   "sha256": "0e543d1860b0960275e79d32c3cb5579ca111bc2e1d193c6114f767dfa7c046c",
+   "size": 1279727,
+   "notes": "Editable 3D films: 3D Templates mein Open film package se film kholein, phir objects, camera, movement, text aur sounds khud badlein aur apne computer par render karein. AI ya account zaroori nahi. Page kholne par engine khud aata hai (taqreeban 4 MB)."
   }
  },
  "setup": {
