@@ -1,11 +1,11 @@
 {
  "packages": {
   "5.0.0": {
-   "version": "5.2.0",
-   "file": "5.2.0-for-5.0.0.avatar-update",
-   "sha256": "084e31715c838c09bc37f0c07fcaf796b73321795b0cea930e9e15b23ae0be55",
-   "size": 612834,
-   "notes": "Voice page: sachche number (0 ajnabi, 100 aap khud), blind test, saaf recorder, aur mic band/nikla hua, ghalat text ya goonj foran pakri jati hai. Test ek dafa dobara chalayein."
+   "version": "5.3.0",
+   "file": "5.3.0-for-5.0.0.avatar-update",
+   "sha256": "bfe33722866cf08ff0b7351f881ea2ef27003bdabc1ea8265d707490cc471865",
+   "size": 787175,
+   "notes": "Naya page 3D Templates: dus asli 3D films (planet, marble race, dominoes, bar chart...). Apna title, naam, number aur rang badlein aur apne graphics card par render karein. Page pehli dafa kholne par templates khud aate hain (taqreeban 120 MB)."
   }
  },
  "setup": {
