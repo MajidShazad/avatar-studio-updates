@@ -1,11 +1,11 @@
 {
  "packages": {
   "5.0.0": {
-   "version": "5.4.2",
-   "file": "5.4.2-for-5.0.0.avatar-update",
-   "sha256": "eab5295ff5f550d2fe03956a5fe27f944825bcdf451d0478da69d1525467fa61",
-   "size": 1635788,
-   "notes": "New studio palettes and navigation, My Voice dashboard, Sound uploads, interactive test results, project checks and local edit previews. Local prompts need Ollama and a downloaded model. Dictation needs Whisper. Desktop base 5.0.0."
+   "version": "5.4.3",
+   "file": "5.4.3-for-5.0.0.avatar-update",
+   "sha256": "68ee82fba3bc1f574adcec94a7e0ab2449d978769ef9a2f0137312937325c851",
+   "size": 1830726,
+   "notes": "VoxCPM2 is now opt-in via Setup > Legacy voice compatibility. Existing files stay on disk. Quick selection for installed Qwen3.5 4B with 8K context."
   }
  },
  "setup": {
