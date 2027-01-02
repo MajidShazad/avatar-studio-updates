@@ -1,11 +1,11 @@
 {
  "packages": {
   "5.0.0": {
-   "version": "5.4.3",
-   "file": "5.4.3-for-5.0.0.avatar-update",
-   "sha256": "68ee82fba3bc1f574adcec94a7e0ab2449d978769ef9a2f0137312937325c851",
-   "size": 1830726,
-   "notes": "VoxCPM2 is now opt-in via Setup > Legacy voice compatibility. Existing files stay on disk. Quick selection for installed Qwen3.5 4B with 8K context."
+   "version": "5.4.4",
+   "file": "5.4.4-for-5.0.0.avatar-update",
+   "sha256": "4d1afce77823ba7e0818322cbc363bf129725836020d370868f5477d15d9241d",
+   "size": 1965489,
+   "notes": "Collapsible navigation, dedicated timeline, character thumbnails, storyboard controls, selected Motion edits with preview and undo, local model comparison and blend timing fix. Desktop base 5.0.0."
   }
  },
  "setup": {
