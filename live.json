@@ -1,11 +1,11 @@
 {
  "packages": {
   "5.0.0": {
-   "version": "5.4.0",
-   "file": "5.4.0-for-5.0.0.avatar-update",
-   "sha256": "0e543d1860b0960275e79d32c3cb5579ca111bc2e1d193c6114f767dfa7c046c",
-   "size": 1279727,
-   "notes": "Editable 3D films: 3D Templates mein Open film package se film kholein, phir objects, camera, movement, text aur sounds khud badlein aur apne computer par render karein. AI ya account zaroori nahi. Page kholne par engine khud aata hai (taqreeban 4 MB)."
+   "version": "5.4.1",
+   "file": "5.4.1-for-5.0.0.avatar-update",
+   "sha256": "5e7c4111e66db9ddd881784399172855ea3a175fc4247a2ce30aac11fddd315e",
+   "size": 1561368,
+   "notes": "Studio workspace, voice mastering and room presets, reusable media, PDF pages (requires Poppler), scene edits, optional experimental shot cache and fresh GPU reports. Desktop base 5.0.0."
   }
  },
  "setup": {
